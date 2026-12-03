@@ -8335,7 +8335,9 @@ window.DUTTI_PRODUCTOS = [
     "atributos": [],
     "imagenes": [
       "img/actualizacion/cama-iglu-rosado-negro.webp",
-      "img/actualizacion/cama-iglu-modelos.webp"
+      "img/actualizacion/cama-iglu-jaguar.webp",
+      "img/actualizacion/cama-iglu-rosado.webp",
+      "img/actualizacion/cama-iglu-tigre.webp"
     ],
     "origen": "Actualización 03/12/2026",
     "consultar": false,
@@ -8343,9 +8345,9 @@ window.DUTTI_PRODUCTOS = [
     "fotoDeReferencia": true,
     "fotosPorColor": {
       "Rosado con negro": "img/actualizacion/cama-iglu-rosado-negro.webp",
-      "Diseño de jaguar": "img/actualizacion/cama-iglu-modelos.webp",
-      "Rosado": "img/actualizacion/cama-iglu-modelos.webp",
-      "Diseño de tigre": "img/actualizacion/cama-iglu-modelos.webp"
+      "Diseño de jaguar": "img/actualizacion/cama-iglu-jaguar.webp",
+      "Rosado": "img/actualizacion/cama-iglu-rosado.webp",
+      "Diseño de tigre": "img/actualizacion/cama-iglu-tigre.webp"
     }
   }
 ];
