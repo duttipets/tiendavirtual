@@ -8255,5 +8255,97 @@ window.DUTTI_PRODUCTOS = [
     "veterinario": false,
     "notaVariantes": "Foto de referencia del modelo. La imagen del tamaño seleccionado está pendiente de confirmación.",
     "fotoDeReferencia": true
+  },
+  {
+    "id": "cama-nido-pompon",
+    "nombre": "Cama Nido con Pompón Colgante",
+    "categoria": "Camas y colchonetas",
+    "mascota": "Ambos",
+    "descripcion": "Brinda un espacio resguardado y cálido para que gatos o perros pequeños descansen y jueguen ligeramente con el pompón, ideal para mascotas que buscan seguridad y suavidad.",
+    "variantes": [
+      {
+        "label": "Talla 1 · 30 x 34 x 29 cm",
+        "price": 35,
+        "units": 1,
+        "kind": "talla"
+      },
+      {
+        "label": "Talla 2 · 36 x 34 x 29 cm",
+        "price": 45,
+        "units": 1,
+        "kind": "talla"
+      },
+      {
+        "label": "Talla 3 · 40 x 41 x 34 cm",
+        "price": 55,
+        "units": 1,
+        "kind": "talla"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/cama-nido-pompon.webp"
+    ],
+    "origen": "Actualización 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "fotoDeReferencia": true
+  },
+  {
+    "id": "cama-iglu-plegable",
+    "nombre": "Cama Iglú Plegable con Entrada Abatible",
+    "categoria": "Camas y colchonetas",
+    "mascota": "Ambos",
+    "descripcion": "Ofrece refugio, abrigo y privacidad para perros pequeños y gatos, ayudando a conservar el calor corporal y a darles un rincón propio para dormir.",
+    "variantes": [
+      {
+        "label": "Talla S",
+        "price": 35,
+        "units": 1,
+        "kind": "talla"
+      },
+      {
+        "label": "Talla M",
+        "price": 40,
+        "units": 1,
+        "kind": "talla"
+      },
+      {
+        "label": "Talla L",
+        "price": 50,
+        "units": 1,
+        "kind": "talla"
+      },
+      {
+        "label": "Talla XL",
+        "price": 75,
+        "units": 1,
+        "kind": "talla"
+      }
+    ],
+    "sabores": [],
+    "colores": [
+      "Rosado con negro",
+      "Diseño de jaguar",
+      "Rosado",
+      "Diseño de tigre"
+    ],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/cama-iglu-rosado-negro.webp",
+      "img/actualizacion/cama-iglu-modelos.webp"
+    ],
+    "origen": "Actualización 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "fotoDeReferencia": true,
+    "fotosPorColor": {
+      "Rosado con negro": "img/actualizacion/cama-iglu-rosado-negro.webp",
+      "Diseño de jaguar": "img/actualizacion/cama-iglu-modelos.webp",
+      "Rosado": "img/actualizacion/cama-iglu-modelos.webp",
+      "Diseño de tigre": "img/actualizacion/cama-iglu-modelos.webp"
+    }
   }
 ];
