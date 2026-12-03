@@ -8349,5 +8349,116 @@ window.DUTTI_PRODUCTOS = [
       "Rosado": "img/actualizacion/cama-iglu-rosado.webp",
       "Diseño de tigre": "img/actualizacion/cama-iglu-tigre.webp"
     }
+  },
+  {
+    "id": "arenero-cerrado-pala-integrada",
+    "nombre": "Arenero Cerrado con Pala Integrada",
+    "categoria": "Areneros",
+    "mascota": "Gatos",
+    "descripcion": "Arenero cubierto de estructura cerrada con puerta frontal abatible y pala acoplada en el lateral/posterior. Combina la privacidad y contención de olores de un arenero cerrado con la practicidad de tener una pala a la mano para la limpieza diaria rápida.",
+    "variantes": [
+      {
+        "label": "Unidad",
+        "price": 45,
+        "units": 1,
+        "kind": "presentacion"
+      }
+    ],
+    "sabores": [],
+    "colores": [
+      "Celeste",
+      "Negro",
+      "Gris",
+      "Morado",
+      "Rosado"
+    ],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/arenero-pala-celeste.webp",
+      "img/actualizacion/arenero-pala-negro.webp",
+      "img/actualizacion/arenero-pala-gris.webp",
+      "img/actualizacion/arenero-pala-morado.webp",
+      "img/actualizacion/arenero-pala-rosado.webp"
+    ],
+    "origen": "Actualización 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "fotosPorColor": {
+      "Celeste": "img/actualizacion/arenero-pala-celeste.webp",
+      "Negro": "img/actualizacion/arenero-pala-negro.webp",
+      "Gris": "img/actualizacion/arenero-pala-gris.webp",
+      "Morado": "img/actualizacion/arenero-pala-morado.webp",
+      "Rosado": "img/actualizacion/arenero-pala-rosado.webp"
+    }
+  },
+  {
+    "id": "arenero-abierto-clasico",
+    "nombre": "Arenero Abierto Clásica para Gatos",
+    "categoria": "Areneros",
+    "mascota": "Gatos",
+    "descripcion": "Arenero abierto de plástico resistente con bordes elevados. Ideal para gatos que prefieren espacios abiertos y con buena ventilación, o para gatitos y gatos mayores que entran y salen con facilidad. Sus bordes altos ayudan a contener parte de la arena al escarbar.",
+    "variantes": [
+      {
+        "label": "Unidad",
+        "price": 28,
+        "units": 1,
+        "kind": "presentacion"
+      }
+    ],
+    "sabores": [],
+    "colores": [
+      "Celeste",
+      "Rosado"
+    ],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/arenero-abierto-celeste.webp",
+      "img/actualizacion/arenero-abierto-rosado.webp"
+    ],
+    "origen": "Actualización 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "fotosPorColor": {
+      "Celeste": "img/actualizacion/arenero-abierto-celeste.webp",
+      "Rosado": "img/actualizacion/arenero-abierto-rosado.webp"
+    }
+  },
+  {
+    "id": "arenero-cerrado-puerta-batiente",
+    "nombre": "Arenero Cerrado Cubierto con Puerta Batiente",
+    "categoria": "Areneros",
+    "mascota": "Gatos",
+    "descripcion": "Arenero cerrado con tapa superior desmontable y puerta frontal abatible semitransparente. Brinda mayor privacidad al gato, ayuda a disimular olores y reduce la dispersión de arena hacia el exterior. La tapa desmontable facilita la limpieza profunda y el cambio de arena.",
+    "variantes": [
+      {
+        "label": "Unidad",
+        "price": 55,
+        "units": 1,
+        "kind": "presentacion"
+      }
+    ],
+    "sabores": [],
+    "colores": [
+      "Verde",
+      "Celeste",
+      "Rosado",
+      "Gris"
+    ],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/arenero-puerta-verde.webp",
+      "img/actualizacion/arenero-puerta-celeste.webp",
+      "img/actualizacion/arenero-puerta-rosado.webp",
+      "img/actualizacion/arenero-puerta-gris.webp"
+    ],
+    "origen": "Actualización 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "fotosPorColor": {
+      "Verde": "img/actualizacion/arenero-puerta-verde.webp",
+      "Celeste": "img/actualizacion/arenero-puerta-celeste.webp",
+      "Rosado": "img/actualizacion/arenero-puerta-rosado.webp",
+      "Gris": "img/actualizacion/arenero-puerta-gris.webp"
+    }
   }
 ];
