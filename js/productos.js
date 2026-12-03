@@ -4005,7 +4005,14 @@ window.DUTTI_PRODUCTOS = [
     "categoria": "Transportadoras",
     "mascota": "Ambos",
     "descripcion": "Lleva a tu engreído a todas partes con comodidad y estilo, con un diseño adorable de huellita, ideal para facilitar los paseos, visitas al veterinario y pequeños viajes. Su estructura brinda un espacio acogedor para tu mascota, mientras que su diseño compacto permite transportarlo de manera práctica y cómoda.",
-    "variantes": [],
+    "variantes": [
+      {
+        "label": "Unidad",
+        "price": 45.0,
+        "units": 1,
+        "kind": "presentacion"
+      }
+    ],
     "sabores": [],
     "colores": [],
     "atributos": [
@@ -4018,7 +4025,7 @@ window.DUTTI_PRODUCTOS = [
       "img/productos/p090.webp"
     ],
     "origen": "Párrafo 1322 del Word",
-    "consultar": true,
+    "consultar": false,
     "veterinario": false
   },
   {
