@@ -8460,5 +8460,393 @@ window.DUTTI_PRODUCTOS = [
       "Rosado": "img/actualizacion/arenero-puerta-rosado.webp",
       "Gris": "img/actualizacion/arenero-puerta-gris.webp"
     }
+  },
+  {
+    "id": "soga-ahogue-cuello",
+    "nombre": "Soga de Ahogue / Adiestramiento para Cuello",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Soga resistente de ajuste alrededor del cuello para entrenamiento y guía.",
+    "variantes": [
+      {
+        "label": "1 m · Grueso",
+        "price": 10,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-ahogue-cuello-01.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-ahogue-cuello-01.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-ahogue-integrada",
+    "nombre": "Soga de Ahogue / Adiestramiento con Correa Integrada",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Soga de cuello con correa integrada, mango tipo lazo y herraje metálico.",
+    "variantes": [
+      {
+        "label": "1 m · Grueso",
+        "price": 17,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-ahogue-integrada-01.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-ahogue-integrada-01.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-mango-acolchado",
+    "nombre": "Correa de Soga Mango Acolchado",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Cuerda de nylon trenzado con mango acolchado y mosquetón metálico giratorio.",
+    "variantes": [
+      {
+        "label": "Unidad",
+        "price": 8,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-mango-acolchado-01.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-mango-acolchado-01.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-retractil",
+    "nombre": "Correa Retráctil Automática 5MT",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Correa retráctil de 5 metros con carcasa ergonómica y botón de freno y bloqueo.",
+    "variantes": [
+      {
+        "label": "5 m",
+        "price": 22,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-retractil-01.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-retractil-01.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-cadena-nylon",
+    "nombre": "Correa de Cadena Metálica con Mango de Nylon",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Cadena de acero cromado con mango de nylon acolchado y mosquetón metálico.",
+    "variantes": [
+      {
+        "label": "2.0 mm · 1.2 m",
+        "price": 7,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-nylon-01.webp"
+      },
+      {
+        "label": "3.0 mm · 1.2 m",
+        "price": 8,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-nylon-02.webp"
+      },
+      {
+        "label": "3.5 mm · 1.2 m",
+        "price": 12,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-nylon-03.webp"
+      },
+      {
+        "label": "4.0 mm · 1.2 m",
+        "price": 14,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-nylon-04.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-cadena-nylon-01.webp",
+      "img/actualizacion/soga-cadena-nylon-02.webp",
+      "img/actualizacion/soga-cadena-nylon-03.webp",
+      "img/actualizacion/soga-cadena-nylon-04.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-cadena-mosqueton",
+    "nombre": "Correas de Cadena Metálica con Mosquetón",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Cadena de acero cromado con mosquetón reforzado de enganche rápido.",
+    "variantes": [
+      {
+        "label": "# 2.5",
+        "price": 6,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-mosqueton-01.webp"
+      },
+      {
+        "label": "# 3",
+        "price": 8,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-mosqueton-02.webp"
+      },
+      {
+        "label": "# 3.5",
+        "price": 10,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-mosqueton-03.webp"
+      },
+      {
+        "label": "# 4",
+        "price": 13,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-mosqueton-04.webp"
+      },
+      {
+        "label": "# 5",
+        "price": 16,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-mosqueton-05.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-cadena-mosqueton-01.webp",
+      "img/actualizacion/soga-cadena-mosqueton-02.webp",
+      "img/actualizacion/soga-cadena-mosqueton-03.webp",
+      "img/actualizacion/soga-cadena-mosqueton-04.webp",
+      "img/actualizacion/soga-cadena-mosqueton-05.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-collar-cadena",
+    "nombre": "Collares de Ahorque / Adiestramiento (Cadena Metálica)",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Collar metálico cromado disponible en distintos tamaños.",
+    "variantes": [
+      {
+        "label": "Chico",
+        "price": 6,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-collar-cadena-01.webp"
+      },
+      {
+        "label": "Mediano",
+        "price": 8,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-collar-cadena-02.webp"
+      },
+      {
+        "label": "Grande",
+        "price": 10,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-collar-cadena-03.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-collar-cadena-01.webp",
+      "img/actualizacion/soga-collar-cadena-02.webp",
+      "img/actualizacion/soga-collar-cadena-03.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-tiro",
+    "nombre": "Tiro Soga",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Correa de soga con mango de lazo y gancho metálico de enganche rápido.",
+    "variantes": [
+      {
+        "label": "1.20 m · Delgado",
+        "price": 7,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-tiro-01.webp"
+      },
+      {
+        "label": "1.20 m · Mediano",
+        "price": 10,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-tiro-02.webp"
+      },
+      {
+        "label": "1.20 m · Grueso",
+        "price": 14,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-tiro-03.webp"
+      },
+      {
+        "label": "2 m · Delgado",
+        "price": 12,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-tiro-04.webp"
+      },
+      {
+        "label": "2 m · Mediano",
+        "price": 15,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-tiro-05.webp"
+      },
+      {
+        "label": "2 m · Grueso",
+        "price": 18,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-tiro-06.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-tiro-01.webp",
+      "img/actualizacion/soga-tiro-02.webp",
+      "img/actualizacion/soga-tiro-03.webp",
+      "img/actualizacion/soga-tiro-04.webp",
+      "img/actualizacion/soga-tiro-05.webp",
+      "img/actualizacion/soga-tiro-06.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-extra-gruesa",
+    "nombre": "Soga Extra Gruesa",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Soga de nylon trenzado con mango de lazo, uniones reforzadas y mosquetón giratorio.",
+    "variantes": [
+      {
+        "label": "Corta · 50 cm",
+        "price": 12,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-extra-gruesa-01.webp"
+      },
+      {
+        "label": "Larga · 1.20 m",
+        "price": 18,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-extra-gruesa-02.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-extra-gruesa-01.webp",
+      "img/actualizacion/soga-extra-gruesa-02.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
+  },
+  {
+    "id": "soga-cadena-cuero",
+    "nombre": "Correas de Cadena Metálica con Asa de Cuero",
+    "categoria": "Sogas",
+    "mascota": "Perros",
+    "descripcion": "Correa de cadena metálica con asa de cuero y gancho de enganche rápido.",
+    "variantes": [
+      {
+        "label": "1 m · Delgado",
+        "price": 22,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-cuero-01.webp"
+      },
+      {
+        "label": "1 m · Grueso",
+        "price": 24,
+        "units": 1,
+        "kind": "presentacion",
+        "foto": "img/actualizacion/soga-cadena-cuero-02.webp"
+      }
+    ],
+    "sabores": [],
+    "colores": [],
+    "atributos": [],
+    "imagenes": [
+      "img/actualizacion/soga-cadena-cuero-01.webp",
+      "img/actualizacion/soga-cadena-cuero-02.webp"
+    ],
+    "origen": "Catálogo Dutti Pets — Sogas, 03/12/2026",
+    "consultar": false,
+    "veterinario": false,
+    "notaVariantes": "Imágenes referenciales; confirmar color y dimensiones exactas antes del pedido."
   }
 ];
